@@ -4,7 +4,7 @@ go 1.18
 
 require (
 	github.com/labstack/echo v3.3.10+incompatible
-	github.com/sirupsen/logrus v1.8.1
+	github.com/sirupsen/logrus v1.8.3
 )
 
 require (
