@@ -1,3 +1,3 @@
-FROM grafana/tempo:3.0.0
+FROM grafana/tempo:3.1.2
 
 COPY tempo.yaml /etc/tempo.yaml
